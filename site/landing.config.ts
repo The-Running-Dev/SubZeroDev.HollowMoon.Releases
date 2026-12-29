@@ -101,7 +101,7 @@ export default defineLandingPage({
       metadata: {
         title: "Hollow Moon: a gothic action-adventure for Windows",
         description: "Painted monster duels, 3D encounters and a persistent campaign. Free open beta for Windows.",
-        canonical: "https://hollowmoon.subzerodev.com/",
+        canonicalUrl: "https://hollowmoon.subzerodev.com/",
       },
     },
   ],
