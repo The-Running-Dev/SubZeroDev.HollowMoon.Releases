@@ -45,3 +45,14 @@ footer { padding: 2rem 0 3rem; font-size: .95rem; }
   .columns.two, .gallery { grid-template-columns: 1fr; }
   nav a:not(.button) { display: none; }
 }
+
+.guide .toc { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; padding: 0; list-style: none; }
+.guide li + li { margin-top: .35rem; }
+.guide section p, .guide section li, .guide dd { max-width: 46rem; }
+a.mark { text-decoration: none; }
+nav a[aria-current="page"] { text-decoration: underline; }
+.guide dl { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 1.5rem; }
+.guide dd { margin: 0; }
+@media (max-width: 40rem) { .guide dl { grid-template-columns: 1fr; gap: .2rem; } .guide dd { margin-bottom: .8rem; } }
+nav a.guide-link:not(.button) { display: inline; }
+.guide .toc li + li { margin-top: 0; }
